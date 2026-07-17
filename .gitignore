@@ -1,4 +1,9 @@
-node_modules
-dist
-.env
-*.local
+# 依赖
+node_modules/
+# 打包产物
+dist/
+# 环境变量（建议不要上传）
+.env.local
+# 编辑器配置
+.vscode/
+.idea/
